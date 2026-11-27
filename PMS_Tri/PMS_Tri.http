@@ -1,0 +1,6 @@
+@PMS_Tri_HostAddress = http://localhost:5200
+
+GET {{PMS_Tri_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
